@@ -1,6 +1,6 @@
 {
   "name": "uuid-lottery",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Gamble with your UUIDs!",
   "keywords": [
     "uuid"
@@ -16,13 +16,16 @@
   "license": "MIT",
   "author": "Michael Everingham <36551116+michaeleveringham@users.noreply.github.com>",
   "type": "module",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.json"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
-    "@types/uuid": "^10.0.0"
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "uuid": "^13.0.0"
