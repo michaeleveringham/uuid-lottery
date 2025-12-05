@@ -1,0 +1,30 @@
+{
+  "name": "uuid-lottery",
+  "version": "1.0.1",
+  "description": "Gamble with your UUIDs!",
+  "keywords": [
+    "uuid"
+  ],
+  "homepage": "https://github.com/michaeleveringham/uuid-lottery#readme",
+  "bugs": {
+    "url": "https://github.com/michaeleveringham/uuid-lottery/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michaeleveringham/uuid-lottery.git"
+  },
+  "license": "MIT",
+  "author": "Michael Everingham <36551116+michaeleveringham@users.noreply.github.com>",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/uuid": "^10.0.0"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
