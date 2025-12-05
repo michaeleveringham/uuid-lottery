@@ -31,7 +31,7 @@ const idCollection = new IdCollection(1000);
  * @returns A (New? Old? Who knows!) UUID string.
  */
 export function uuidGamble(): string {
-    if (crypto.randomInt(0, MAX_GAMBLER_SEARCH) === 5_000) {
+    if (crypto.randomInt(0, MAX_GAMBLER_SEARCH) === Math.floor(MAX_GAMBLER_SEARCH / 2)) {
         const ids = idCollection.ids;
         if (ids.length > 0) {
             const randomIndex = crypto.randomInt(0, ids.length);
